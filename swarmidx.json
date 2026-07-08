@@ -1,0 +1,16 @@
+{
+  "registry": {
+    "scope": "genlayerlabs"
+  },
+  "packages": [
+    {
+      "name": "bulletin",
+      "dir": ".",
+      "kind": "handler",
+      "description": "Single-slot ambient operator note: trusted-source-gated set/clear (FAIL CLOSED when ungated), open status, TTL expiry; hosts prepend it to every agent turn via the :persistent_term read API (apply_to/2) — announcements reach all agents at zero LLM fan-out cost",
+      "docs": "README.md",
+      "skill": ".claude/skills/genswarms-bulletin-use/SKILL.md",
+      "module": "Genswarms.Bulletin"
+    }
+  ]
+}

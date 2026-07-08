@@ -1,0 +1,4 @@
+{
+  "module": "Genswarms.Bulletin",
+  "files": ["lib/genswarms/bulletin.ex"]
+}
